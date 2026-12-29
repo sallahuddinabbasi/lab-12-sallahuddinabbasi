@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables & Database
+.env
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large datasets (>100 MB GitHub file limit)
+WELFake_Dataset.csv
+cleaned_welfake_news.csv
+eda/cleaned_welfake_news.csv

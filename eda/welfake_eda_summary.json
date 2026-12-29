@@ -1,0 +1,140 @@
+{
+  "raw_rows": 72134,
+  "after_null_blank_removal": 71351,
+  "duplicates_removed": 8243,
+  "cleaned_rows": 63108,
+  "real_count": 34789,
+  "fake_count": 28319,
+  "untitled_fake_only": 518,
+  "untitled_real": 0,
+  "word_count_stats": {
+    "mean": 547.2,
+    "median": 404.0,
+    "max": 24234,
+    "p95": 1404
+  },
+  "short_article_pct": {
+    "real": 1.13,
+    "fake": 5.86
+  },
+  "by_length_category": {
+    "Short (≤100)": {
+      "real": 4044,
+      "fake": 3023
+    },
+    "Medium (101–400)": {
+      "real": 11603,
+      "fake": 12309
+    },
+    "Long (401–800)": {
+      "real": 10744,
+      "fake": 9241
+    },
+    "Very Long (>800)": {
+      "real": 8398,
+      "fake": 3746
+    }
+  },
+  "deciles": [
+    {
+      "label": "D1 (0–92)",
+      "count": 6354,
+      "fake_rate": 45.0
+    },
+    {
+      "label": "D2 (92–191)",
+      "count": 6298,
+      "fake_rate": 40.6
+    },
+    {
+      "label": "D3 (191–283)",
+      "count": 6296,
+      "fake_rate": 52.3
+    },
+    {
+      "label": "D4 (283–349)",
+      "count": 6387,
+      "fake_rate": 57.7
+    },
+    {
+      "label": "D5 (349–404)",
+      "count": 6227,
+      "fake_rate": 50.3
+    },
+    {
+      "label": "D6 (404–479)",
+      "count": 6359,
+      "fake_rate": 49.9
+    },
+    {
+      "label": "D7 (479–595)",
+      "count": 6272,
+      "fake_rate": 52.1
+    },
+    {
+      "label": "D8 (595–783)",
+      "count": 6326,
+      "fake_rate": 39.0
+    },
+    {
+      "label": "D9 (783–1106)",
+      "count": 6282,
+      "fake_rate": 28.0
+    },
+    {
+      "label": "D10 (1106–24234)",
+      "count": 6307,
+      "fake_rate": 33.7
+    }
+  ],
+  "sensational_terms_fake": {
+    "secret": 9100,
+    "cure": 1807,
+    "conspiracy": 1767,
+    "exposed": 1119,
+    "leaked": 998,
+    "shocking": 996,
+    "insane": 748,
+    "hoax": 415,
+    "urgent": 370,
+    "cover-up": 328,
+    "miracle": 245,
+    "you won't believe": 0
+  },
+  "signals": {
+    "text_word_count": {
+      "real": 578.2833,
+      "fake": 508.9754
+    },
+    "title_word_count": {
+      "real": 11.0525,
+      "fake": 12.8967
+    },
+    "exclamation_count": {
+      "real": 0.1585,
+      "fake": 0.8902
+    },
+    "caps_word_ratio": {
+      "real": 0.0082,
+      "fake": 0.0145
+    },
+    "sensational_hits": {
+      "real": 0.5753,
+      "fake": 0.6318
+    },
+    "credible_hits": {
+      "real": 2.6877,
+      "fake": 1.141
+    }
+  },
+  "correlations_with_fake": {
+    "title_char_count": 0.263,
+    "title_word_count": 0.233,
+    "exclamation_count": 0.168,
+    "caps_word_ratio": 0.104,
+    "sensational_hits": 0.02,
+    "text_word_count": -0.056,
+    "text_char_count": -0.059,
+    "credible_hits": -0.295
+  }
+}
